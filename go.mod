@@ -4,7 +4,7 @@ go 1.26
 
 require (
 	github.com/fatih/color v1.19.0
-	github.com/mattn/go-colorable v0.1.14
+	github.com/mattn/go-colorable v0.1.15
 	github.com/nwidger/jsoncolor v0.3.2
 	github.com/pkg/errors v0.9.1
 )
